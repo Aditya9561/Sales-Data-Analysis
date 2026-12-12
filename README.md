@@ -1,62 +1,157 @@
-# Sales Data Analysis Project
+# 📊 Sales Data Analysis & Interactive Dashboard
 
-## Overview
-This project analyses sales data using Python, Pandas, and MySQL to identify sales trends, customer purchasing patterns, product performance, and payment preferences.
+An end-to-end sales data analysis project using **Python, Pandas, MySQL, SQL, Plotly, and Streamlit** to explore sales performance and generate meaningful business insights.
 
-## Project Objectives
+## 📌 Project Overview
+
+This project analyzes a sales dataset containing 500 transactions to identify sales trends, customer purchasing patterns, product performance, regional revenue, and payment preferences.
+
+The project includes:
+- Data exploration and analysis using Python and Pandas.
+- SQL-based sales analysis using MySQL.
+- An interactive dashboard developed using Streamlit and Plotly.
+- Business insights derived from the dataset.
+
+## 🎯 Project Objectives
+
 - Analyse overall sales performance.
-- Compare sales across regions.
+- Compare sales across different regions.
 - Identify top-performing products and customers.
 - Examine monthly sales trends.
 - Analyse payment methods.
 - Investigate the relationship between discounts and sales.
+- Build an interactive sales analytics dashboard.
 
-## Tools and Technologies
-- Python
-- Pandas
-- Jupyter Notebook
-- MySQL
-- SQL
+## 🛠️ Tools and Technologies
 
-## Project Structure
+| Technology | Purpose |
+|---|---|
+| Python | Programming and data analysis |
+| Pandas | Data manipulation and analysis |
+| MySQL | Database management |
+| SQL | Database queries and analysis |
+| Plotly Express | Interactive visualizations |
+| Streamlit | Dashboard development |
+| JupyterLab | Data exploration and analysis |
 
+## 📁 Project Structure
+
+```text
 Sales_Data_Analysis/
-- Data/ — Dataset used for analysis
-- Notebooks/ — Python notebook for dataset creation and analysis
-- Dashboard/ — Reserved for future Power BI dashboard
-- sales_analysis.sql — SQL analysis queries
-- project_insights.txt — Summary of findings
+│
+├── data/
+│   └── sales_data.csv
+│
+├── notebooks/
+│   └── 01_sales_data_analysis.ipynb
+│
+├── dashboard/
+│   ├── app.py
+│   ├── sales_by_region.png
+│   ├── sales_by_product.png
+│   ├── monthly_sales_trend.png
+│   └── payment_mode_distribution.png
+│
+└── README.md
+```
 
-## Key Findings
-- Total sales revenue: ₹12,640,198
-- Total records analysed: 500
-- Total quantity sold: 1,532
-- Average sales per order: ₹25,280.40
-- Top-performing region by revenue: South
-- Highest-revenue product: Laptop
-- Highest-sales month: May 2025
-- Most-used payment method: Cash, with 110 orders
+## 📊 Dashboard Features
 
-## Visualizations
+The interactive Streamlit dashboard provides:
+
+- **Business KPIs:** Total Revenue, Total Orders, Units Sold, and Average Order Value.
+- **Interactive Filters:** Region, Product Category, Payment Mode, and Date Range.
+- **Regional Analysis:** Compare revenue across regions.
+- **Category Analysis:** Explore sales by product category.
+- **Monthly Trends:** Track monthly sales performance.
+- **Product Analysis:** Identify top products by revenue and quantity sold.
+- **Customer Analysis:** Identify the top 10 customers by sales.
+- **Payment Analysis:** Explore sales distribution by payment mode.
+- **Discount Analysis:** Compare average order sales across discount levels.
+- **Data Export:** Download filtered transaction records as CSV.
+
+## 📈 Key Findings
+
+Based on the sample dataset:
+
+| Metric | Result |
+|---|---:|
+| Total Sales Revenue | ₹12,640,198 |
+| Total Records Analysed | 500 |
+| Total Quantity Sold | 1,532 |
+| Average Sales per Order | ₹25,280.40 |
+| Highest-Revenue Region | South |
+| Highest-Revenue Category | Electronics |
+| Highest-Revenue Product | Laptop |
+| Highest-Sales Month | May 2025 |
+| Most-Used Payment Method by Orders | Cash (110 orders) |
+| Highest-Revenue Payment Method | UPI |
+
+## 📉 Visualizations
 
 ### 1. Total Sales by Region
-![Sales by Region](Dashboard/sales_by_region.png)
+
+![Sales by Region](dashboard/sales_by_region.png)
 
 ### 2. Total Sales by Product
-![Sales by Product](Dashboard/sales_by_product.png)
+
+![Sales by Product](dashboard/sales_by_product.png)
 
 ### 3. Monthly Sales Trend
-![Monthly Sales Trend](Dashboard/monthly_sales_trend.png)
+
+![Monthly Sales Trend](dashboard/monthly_sales_trend.png)
 
 ### 4. Orders by Payment Mode
-![Payment Mode Distribution](Dashboard/payment_mode_distribution.png)
 
+![Payment Mode Distribution](dashboard/payment_mode_distribution.png)
 
-## Current Status
-Python and SQL analyses have been completed.
-The Power BI dashboard is planned for a future stage.
+## ⚙️ Installation and Setup
 
-## Future Improvements
-- Build an interactive Power BI dashboard.
-- Improve visualisation of sales trends.
-- Add further business insights.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Aditya9561/Sales-Data-Analysis.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Sales_Data_Analysis
+```
+
+### 3. Install required libraries
+
+```bash
+pip install pandas streamlit plotly
+```
+
+### 4. Run the Streamlit dashboard
+
+```bash
+streamlit run dashboard/app.py
+```
+
+The dashboard will open in your web browser.
+
+## 📌 Current Project Status
+
+- [x] Python data analysis
+- [x] SQL analysis
+- [x] Data visualizations
+- [x] Interactive Streamlit dashboard
+- [x] Dashboard filters and KPIs
+- [x] CSV data download
+- [ ] GitHub project documentation and publishing
+- [ ] Dashboard deployment
+
+## 🚀 Future Improvements
+
+- Deploy the dashboard online.
+- Add more advanced business analytics.
+- Improve dashboard functionality and user experience.
+- Explore additional datasets and analytical techniques.
+
+## 👨‍💻 Author
+
+**Aditya Baviskar**
+
