@@ -2,6 +2,10 @@
 
 An end-to-end sales data analysis project using **Python, Pandas, MySQL, SQL, Plotly, and Streamlit** to explore sales performance and generate meaningful business insights.
 
+🚀 **Live Dashboard:** [View Sales Analytics Dashboard](https://sales-data-analysis-npsozldfydsasfvtehe2ga.streamlit.app/)
+
+💻 **GitHub Repository:** [Sales Data Analysis](https://github.com/Aditya9561/Sales-Data-Analysis)
+
 ## 📌 Project Overview
 
 This project analyzes a sales dataset containing 500 transactions to identify sales trends, customer purchasing patterns, product performance, regional revenue, and payment preferences.
