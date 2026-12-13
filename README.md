@@ -1,47 +1,63 @@
-# 📊 Sales Data Analysis & Interactive Dashboard
 
-An end-to-end sales data analysis project using **Python, Pandas, MySQL, SQL, Plotly, and Streamlit** to explore sales performance and generate meaningful business insights.
+# Sales Data Analysis & Interactive Dashboard
 
-🚀 **Live Dashboard:** [View Sales Analytics Dashboard](https://sales-data-analysis-npsozldfydsasfvtehe2ga.streamlit.app/)
+An end-to-end sales analytics project using Python, Pandas, MySQL, SQL, Plotly, and Streamlit to analyse sales performance, discover business trends, and generate actionable insights.
 
-💻 **GitHub Repository:** [Sales Data Analysis](https://github.com/Aditya9561/Sales-Data-Analysis)
+**Live Dashboard:** https://sales-data-analysis-npsozldfydsasfvtehe2ga.streamlit.app/
 
-## 📌 Project Overview
+**GitHub Repository:** https://github.com/Aditya9561/Sales-Data-Analysis
 
-This project analyzes a sales dataset containing 500 transactions to identify sales trends, customer purchasing patterns, product performance, regional revenue, and payment preferences.
+---
 
-The project includes:
-- Data exploration and analysis using Python and Pandas.
-- SQL-based sales analysis using MySQL.
-- An interactive dashboard developed using Streamlit and Plotly.
-- Business insights derived from the dataset.
+## 1. Project Overview
 
-## 🎯 Project Objectives
+This project analyses a sample sales dataset containing 500 transactions to understand business performance across regions, product categories, customers, payment methods, and time periods.
+
+The project combines Python-based data analysis, SQL querying, and an interactive dashboard to demonstrate an end-to-end data analytics workflow.
+
+### Project Components
+
+- Exploratory Data Analysis using Python and Pandas.
+- Database analysis using MySQL and SQL.
+- Interactive dashboard using Streamlit and Plotly.
+- Business insights and data validation.
+- Visual representation of important sales metrics.
+
+## 2. Project Objectives
 
 - Analyse overall sales performance.
-- Compare sales across different regions.
-- Identify top-performing products and customers.
-- Examine monthly sales trends.
-- Analyse payment methods.
-- Investigate the relationship between discounts and sales.
-- Build an interactive sales analytics dashboard.
+- Identify high-performing regions and product categories.
+- Discover top-performing products and customers.
+- Examine monthly sales trends and growth.
+- Analyse customer payment preferences.
+- Evaluate sales performance across discount levels.
+- Validate dataset quality.
+- Present findings through an interactive dashboard.
 
-## 🛠️ Tools and Technologies
+## 3. Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | Python | Programming and data analysis |
 | Pandas | Data manipulation and analysis |
 | MySQL | Database management |
-| SQL | Database queries and analysis |
-| Plotly Express | Interactive visualizations |
-| Streamlit | Dashboard development |
-| JupyterLab | Data exploration and analysis |
+| SQL | Business queries and data analysis |
+| Plotly | Interactive visualisations |
+| Streamlit | Interactive dashboard |
+| Jupyter Notebook | Exploratory data analysis |
+| Git and GitHub | Version control and project publishing |
 
-## 📁 Project Structure
+## 4. Project Structure
 
 ```text
 Sales_Data_Analysis/
+│
+├── dashboard/
+│   ├── app.py
+│   ├── monthly_sales_trend.png
+│   ├── payment_mode_distribution.png
+│   ├── sales_by_product.png
+│   └── sales_by_region.png
 │
 ├── data/
 │   └── sales_data.csv
@@ -49,113 +65,237 @@ Sales_Data_Analysis/
 ├── notebooks/
 │   └── 01_sales_data_analysis.ipynb
 │
-├── dashboard/
-│   ├── app.py
-│   ├── sales_by_region.png
-│   ├── sales_by_product.png
-│   ├── monthly_sales_trend.png
-│   └── payment_mode_distribution.png
-│
-└── README.md
+├── .gitignore
+├── project_insights.txt
+├── README.md
+├── requirements.txt
+└── sales_analysis.sql
 ```
 
-## 📊 Dashboard Features
+## 5. Dataset Description
 
-The interactive Streamlit dashboard provides:
+The project uses a sample sales dataset containing 500 records and 12 columns.
 
-- **Business KPIs:** Total Revenue, Total Orders, Units Sold, and Average Order Value.
-- **Interactive Filters:** Region, Product Category, Payment Mode, and Date Range.
+| Column | Description |
+|---|---|
+| Order_ID | Unique order identifier |
+| Order_Date | Date of transaction |
+| Customer_Name | Customer identifier |
+| Region | Sales region |
+| Category | Product category |
+| Product | Product name |
+| Quantity | Units purchased |
+| Unit_Price | Price per unit |
+| Discount | Discount percentage |
+| Sales | Final sales amount |
+| Payment_Mode | Payment method |
+| Month | Month of transaction |
+
+The dataset is intended for analytical and educational purposes.
+
+## 6. Python Analysis
+
+Python and Pandas were used to:
+
+- Explore dataset structure and characteristics.
+- Calculate business performance metrics.
+- Analyse regional and category-wise sales.
+- Identify top products and customers.
+- Examine monthly sales patterns.
+- Study payment methods and discount levels.
+- Generate visualisations for business analysis.
+
+The complete exploratory analysis is available in:
+
+`notebooks/01_sales_data_analysis.ipynb`
+
+## 7. SQL Analysis Using MySQL
+
+MySQL was used to perform structured sales analysis and extract business insights.
+
+The SQL script contains 21 analytical sections covering:
+
+- Dataset exploration and overall business KPIs.
+- Regional and category-wise sales performance.
+- Payment method analysis.
+- Top products and customers by revenue.
+- Monthly sales performance.
+- Discount-level analysis.
+- Month-over-month revenue growth.
+- Customer revenue ranking.
+- Below-average product performance.
+- Regional and category comparisons.
+- Average order value by region.
+- Repeat customer analysis.
+- Monthly cumulative revenue.
+- Day-of-week sales analysis.
+- Product revenue contribution.
+- Data quality validation.
+- Duplicate order identification.
+
+### SQL Concepts Demonstrated
+
+- SELECT and WHERE
+- Aggregate functions
+- GROUP BY and ORDER BY
+- CASE WHEN
+- Common Table Expressions (CTEs)
+- Subqueries
+- LAG()
+- DENSE_RANK()
+- Window functions
+- SUM() OVER()
+- Data validation queries
+
+SQL source file:
+
+`sales_analysis.sql`
+
+### Data Validation Results
+
+The validation queries checked the following conditions:
+
+| Validation Metric | Result |
+|---|---:|
+| Total records | 500 |
+| Records with missing values | 0 |
+| Records with invalid values | 0 |
+| Sales calculation mismatches | 0 |
+| Duplicate Order_ID records | 0 |
+
+All 500 records passed the implemented validation checks.
+
+## 8. Interactive Dashboard Features
+
+The Streamlit dashboard provides:
+
+- **Business KPIs:** Total revenue, total orders, units sold, and average order value.
+- **Interactive Filters:** Region, category, product, and time period.
 - **Regional Analysis:** Compare revenue across regions.
-- **Category Analysis:** Explore sales by product category.
-- **Monthly Trends:** Track monthly sales performance.
-- **Product Analysis:** Identify top products by revenue and quantity sold.
-- **Customer Analysis:** Identify the top 10 customers by sales.
-- **Payment Analysis:** Explore sales distribution by payment mode.
-- **Discount Analysis:** Compare average order sales across discount levels.
+- **Category Analysis:** Explore product category performance.
+- **Monthly Trends:** Track sales performance over time.
+- **Product Analysis:** Identify top products by revenue and quantity.
+- **Customer Analysis:** Explore top customers by sales.
+- **Payment Analysis:** Compare payment methods.
+- **Discount Analysis:** Examine sales across discount levels.
 - **Data Export:** Download filtered transaction records as CSV.
 
-## 📈 Key Findings
+## 9. Key Business Findings
 
 Based on the sample dataset:
 
 | Metric | Result |
 |---|---:|
 | Total Sales Revenue | ₹12,640,198 |
-| Total Records Analysed | 500 |
+| Total Transactions | 500 |
 | Total Quantity Sold | 1,532 |
-| Average Sales per Order | ₹25,280.40 |
+| Average Order Value | ₹25,280.40 |
 | Highest-Revenue Region | South |
 | Highest-Revenue Category | Electronics |
 | Highest-Revenue Product | Laptop |
 | Highest-Sales Month | May 2025 |
-| Most-Used Payment Method by Orders | Cash (110 orders) |
-| Highest-Revenue Payment Method | UPI |
+| Most Orders by Payment Mode | Cash (110) |
+| Highest-Revenue Payment Mode | UPI |
 
-## 📉 Visualizations
+### Additional Observations
 
-### 1. Total Sales by Region
+- South generated the highest regional revenue.
+- Electronics was the leading category by revenue.
+- Laptops generated the highest product revenue.
+- May recorded the highest monthly revenue.
+- Cash had the highest number of transactions, while UPI generated the highest payment-mode revenue.
+
+These findings describe the sample dataset and should not be interpreted as real-world market statistics.
+
+## 10. Dashboard Visualisations
+
+### Sales by Region
 
 ![Sales by Region](dashboard/sales_by_region.png)
 
-### 2. Total Sales by Product
+### Sales by Product
 
 ![Sales by Product](dashboard/sales_by_product.png)
 
-### 3. Monthly Sales Trend
+### Monthly Sales Trend
 
 ![Monthly Sales Trend](dashboard/monthly_sales_trend.png)
 
-### 4. Orders by Payment Mode
+### Payment Mode Distribution
 
 ![Payment Mode Distribution](dashboard/payment_mode_distribution.png)
 
-## ⚙️ Installation and Setup
+## 11. Installation and Setup
 
-### 1. Clone the repository
+### Prerequisites
+
+- Python installed.
+- MySQL Server and MySQL Workbench for SQL analysis.
+- Git (optional, for cloning the repository).
+
+### Step 1: Clone the repository
 
 ```bash
 git clone https://github.com/Aditya9561/Sales-Data-Analysis.git
 ```
 
-### 2. Navigate to the project folder
+### Step 2: Navigate to the project directory
 
 ```bash
-cd Sales_Data_Analysis
+cd Sales-Data-Analysis
 ```
 
-### 3. Install required libraries
+### Step 3: Install dependencies
 
 ```bash
-pip install pandas streamlit plotly
+pip install -r requirements.txt
 ```
 
-### 4. Run the Streamlit dashboard
+### Step 4: Run the dashboard
 
 ```bash
 streamlit run dashboard/app.py
 ```
 
-The dashboard will open in your web browser.
+The dashboard will open in your browser.
 
-## 📌 Current Project Status
+### Step 5: Run the SQL analysis
 
-- [x] Python data analysis
-- [x] SQL analysis
-- [x] Data visualizations
+1. Start MySQL Server and open MySQL Workbench.
+2. Create a database named `sales_analysis`.
+3. Import `data/sales_data.csv` into a table named `sales`.
+4. Ensure the imported table columns match the SQL script.
+5. Open `sales_analysis.sql` in MySQL Workbench.
+6. Execute the SQL statements to perform the analysis.
+
+## 12. Project Status
+
+- [x] Dataset preparation
+- [x] Exploratory Data Analysis
+- [x] Python-based analysis
+- [x] SQL-based analysis
+- [x] Data validation
+- [x] Data visualisations
 - [x] Interactive Streamlit dashboard
-- [x] Dashboard filters and KPIs
-- [x] CSV data download
-- [ ] GitHub project documentation and publishing
-- [ ] Dashboard deployment
+- [x] Dashboard deployment
+- [x] Project documentation
 
-## 🚀 Future Improvements
+## 13. Future Improvements
 
-- Deploy the dashboard online.
-- Add more advanced business analytics.
-- Improve dashboard functionality and user experience.
-- Explore additional datasets and analytical techniques.
+- Add predictive sales forecasting.
+- Explore customer segmentation.
+- Develop machine learning-based sales prediction.
+- Improve dashboard design and analytical capabilities.
+- Automate data ingestion and reporting.
 
-## 👨‍💻 Author
+## 14. Author
 
 **Aditya Baviskar**
 
+B.Tech - Artificial Intelligence and Data Science
+
+GitHub: https://github.com/Aditya9561
+
+---
+
+If you find this project useful, feel free to explore the repository and the live dashboard.
